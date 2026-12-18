@@ -83,7 +83,7 @@ export default function App() {
     let cancelled = false;
     Promise.all([
       fetch('/v1/cities.json').then((r) => r.json() as Promise<CityEntry[]>),
-      fetch('/api/validation').then((r) => r.json() as Promise<DatasetAuditReport>),
+      fetch('/v1/audit.json').then((r) => r.json() as Promise<DatasetAuditReport>),
     ])
       .then(([cityList, auditReport]) => {
         if (cancelled) return;

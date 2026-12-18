@@ -8,6 +8,7 @@
     "start": "node server.ts",
     "build": "vite build",
     "export-static": "tsx scripts/export-static.ts",
+    "build:pages": "vite build && tsx scripts/export-static.ts --out dist --merge",
     "test": "node --import tsx --test tests/*.test.ts",
     "preview": "vite preview",
     "clean": "rm -rf dist dist-static server.js",

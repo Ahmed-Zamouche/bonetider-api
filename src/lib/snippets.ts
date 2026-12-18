@@ -309,13 +309,14 @@ curl -i "${origin}${activePath}"
 # 2. Verify 304 Not Modified conditional caching (0 payload bytes on wire)
 curl -i -H 'If-None-Match: ${etagValue}' "${origin}${activePath}"
 
-# 3. Export the entire yearless dataset for all 111 cities to ./dist-static
+# 3. Build BOTH the dark-mode console UI and all 4,333 static /v1/* API files into ./dist
+npm run build:pages
+
+# 4a. Deploy combined UI + API to Cloudflare Pages ($0 egress, no credit card required)
+npx wrangler pages deploy dist --project-name bonetider-api
+
+# 4b. Or export API files only (./dist-static) and sync to a Cloudflare R2 bucket
 npm run export-static
-
-# 4a. Deploy static bundle to Cloudflare Pages ($0 egress, global edge CDN)
-npx wrangler pages deploy dist-static --project-name bonetider-api
-
-# 4b. Or sync static bundle to a Cloudflare R2 bucket with a custom domain
 rclone sync dist-static r2:bonetider-api --transfers 32 --fast-list
 `;
 }

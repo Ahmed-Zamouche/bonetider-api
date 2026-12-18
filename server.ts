@@ -75,12 +75,15 @@ function buildApiRouter(): express.Router {
     next();
   });
 
-  // Dataset integrity audit
-  router.get('/api/validation', (_req, res) => {
-    res.setHeader('Cache-Control', 'no-cache');
+  // Dataset integrity audit (both /v1/audit.json for static parity and /api/validation)
+  const sendAudit = (_req: Request, res: Response) => {
+    res.setHeader('Cache-Control', 'public, max-age=0, must-revalidate');
     res.setHeader('X-Content-Type-Options', 'nosniff');
+    res.setHeader('Access-Control-Allow-Origin', '*');
     res.json(store.audit);
-  });
+  };
+  router.get('/api/validation', sendAudit);
+  router.get('/v1/audit.json', sendAudit);
 
   // Metadata endpoints (must come before /v1/:cityFile)
   router.get('/v1/cities.json', (req, res) => {
