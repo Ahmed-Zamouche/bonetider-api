@@ -1,0 +1,446 @@
+[
+  {
+    "id": "stockholm",
+    "name": "Stockholm"
+  },
+  {
+    "id": "alingsas",
+    "name": "Alingsås"
+  },
+  {
+    "id": "avesta",
+    "name": "Avesta"
+  },
+  {
+    "id": "bengtsfors",
+    "name": "Bengtsfors"
+  },
+  {
+    "id": "boden",
+    "name": "Boden"
+  },
+  {
+    "id": "bollnas",
+    "name": "Bollnäs"
+  },
+  {
+    "id": "borlange",
+    "name": "Borlänge"
+  },
+  {
+    "id": "boras",
+    "name": "Borås"
+  },
+  {
+    "id": "eksjo",
+    "name": "Eksjö"
+  },
+  {
+    "id": "enkoping",
+    "name": "Enköping"
+  },
+  {
+    "id": "eskilstuna",
+    "name": "Eskilstuna"
+  },
+  {
+    "id": "eslov",
+    "name": "Eslöv"
+  },
+  {
+    "id": "fagersta",
+    "name": "Fagersta"
+  },
+  {
+    "id": "falkenberg",
+    "name": "Falkenberg"
+  },
+  {
+    "id": "falkoping",
+    "name": "Falköping"
+  },
+  {
+    "id": "flen",
+    "name": "Flen"
+  },
+  {
+    "id": "filipstad",
+    "name": "Filipstad"
+  },
+  {
+    "id": "gislaved",
+    "name": "Gislaved"
+  },
+  {
+    "id": "gnosjo",
+    "name": "Gnosjö"
+  },
+  {
+    "id": "gallivare",
+    "name": "Gällivare"
+  },
+  {
+    "id": "gavle",
+    "name": "Gävle"
+  },
+  {
+    "id": "goteborg",
+    "name": "Göteborg"
+  },
+  {
+    "id": "halmstad",
+    "name": "Halmstad"
+  },
+  {
+    "id": "haparanda",
+    "name": "Haparanda"
+  },
+  {
+    "id": "hedemora",
+    "name": "Hedemora"
+  },
+  {
+    "id": "helsingborg",
+    "name": "Helsingborg"
+  },
+  {
+    "id": "hudiksvall",
+    "name": "Hudiksvall"
+  },
+  {
+    "id": "hultsfred",
+    "name": "Hultsfred"
+  },
+  {
+    "id": "harnosand",
+    "name": "Härnösand"
+  },
+  {
+    "id": "hassleholm",
+    "name": "Hässleholm"
+  },
+  {
+    "id": "hogsby",
+    "name": "Högsby"
+  },
+  {
+    "id": "horby",
+    "name": "Hörby"
+  },
+  {
+    "id": "jokkmokk",
+    "name": "Jokkmokk"
+  },
+  {
+    "id": "jonkoping",
+    "name": "Jönköping"
+  },
+  {
+    "id": "kalmar",
+    "name": "Kalmar"
+  },
+  {
+    "id": "kalrshamn",
+    "name": "Kalrshamn"
+  },
+  {
+    "id": "karlskoga",
+    "name": "Karlskoga"
+  },
+  {
+    "id": "karlskrona",
+    "name": "Karlskrona"
+  },
+  {
+    "id": "karlstad",
+    "name": "Karlstad"
+  },
+  {
+    "id": "katrineholm",
+    "name": "Katrineholm"
+  },
+  {
+    "id": "kiruna",
+    "name": "Kiruna"
+  },
+  {
+    "id": "kristianstad",
+    "name": "Kristianstad"
+  },
+  {
+    "id": "kristinehamn",
+    "name": "Kristinehamn"
+  },
+  {
+    "id": "koping",
+    "name": "Köping"
+  },
+  {
+    "id": "laholm",
+    "name": "Laholm"
+  },
+  {
+    "id": "landskrona",
+    "name": "Landskrona"
+  },
+  {
+    "id": "lessebo",
+    "name": "Lessebo"
+  },
+  {
+    "id": "lidkoping",
+    "name": "Lidköping"
+  },
+  {
+    "id": "linkoping",
+    "name": "Linköping"
+  },
+  {
+    "id": "ludvika",
+    "name": "Ludvika"
+  },
+  {
+    "id": "lulea",
+    "name": "Luleå"
+  },
+  {
+    "id": "lund",
+    "name": "Lund"
+  },
+  {
+    "id": "lysekil",
+    "name": "Lysekil"
+  },
+  {
+    "id": "malmo",
+    "name": "Malmö"
+  },
+  {
+    "id": "mariestad",
+    "name": "Mariestad"
+  },
+  {
+    "id": "mellerud",
+    "name": "Mellerud"
+  },
+  {
+    "id": "mjolby",
+    "name": "Mjölby"
+  },
+  {
+    "id": "mora",
+    "name": "Mora"
+  },
+  {
+    "id": "munkedal",
+    "name": "Munkedal"
+  },
+  {
+    "id": "monsteras",
+    "name": "Mönsterås"
+  },
+  {
+    "id": "marsta",
+    "name": "Märsta"
+  },
+  {
+    "id": "norrkoping",
+    "name": "Norrköping"
+  },
+  {
+    "id": "norrtalje",
+    "name": "Norrtälje"
+  },
+  {
+    "id": "nybro",
+    "name": "Nybro"
+  },
+  {
+    "id": "nykoping",
+    "name": "Nyköping"
+  },
+  {
+    "id": "nynashamn",
+    "name": "Nynäshamn"
+  },
+  {
+    "id": "nassjo",
+    "name": "Nässjö"
+  },
+  {
+    "id": "oskarshamn",
+    "name": "Oskarshamn"
+  },
+  {
+    "id": "oxelosund",
+    "name": "Oxelösund"
+  },
+  {
+    "id": "pajala",
+    "name": "Pajala"
+  },
+  {
+    "id": "perstorp",
+    "name": "Perstorp"
+  },
+  {
+    "id": "pitea",
+    "name": "Piteå"
+  },
+  {
+    "id": "ronneby",
+    "name": "Ronneby"
+  },
+  {
+    "id": "sala",
+    "name": "Sala"
+  },
+  {
+    "id": "simrishamn",
+    "name": "Simrishamn"
+  },
+  {
+    "id": "skara",
+    "name": "Skara"
+  },
+  {
+    "id": "skelleftea",
+    "name": "Skellefteå"
+  },
+  {
+    "id": "skovde",
+    "name": "Skövde"
+  },
+  {
+    "id": "solleftea",
+    "name": "Sollefteå"
+  },
+  {
+    "id": "strangnas",
+    "name": "Strängnäs"
+  },
+  {
+    "id": "sundsvall",
+    "name": "Sundsvall"
+  },
+  {
+    "id": "saffle",
+    "name": "Säffle"
+  },
+  {
+    "id": "savsjo",
+    "name": "Sävsjö"
+  },
+  {
+    "id": "soderhamn",
+    "name": "Söderhamn"
+  },
+  {
+    "id": "sodertalje",
+    "name": "Södertälje"
+  },
+  {
+    "id": "solvesborg",
+    "name": "Sölvesborg"
+  },
+  {
+    "id": "tierp",
+    "name": "Tierp"
+  },
+  {
+    "id": "torsby",
+    "name": "Torsby"
+  },
+  {
+    "id": "tranemo",
+    "name": "Tranemo"
+  },
+  {
+    "id": "tranas",
+    "name": "Tranås"
+  },
+  {
+    "id": "trelleborg",
+    "name": "Trelleborg"
+  },
+  {
+    "id": "trollhattan",
+    "name": "Trollhättan"
+  },
+  {
+    "id": "uddevalla",
+    "name": "Uddevalla"
+  },
+  {
+    "id": "ulricehamn",
+    "name": "Ulricehamn"
+  },
+  {
+    "id": "umea",
+    "name": "Umeå"
+  },
+  {
+    "id": "uppsala",
+    "name": "Uppsala"
+  },
+  {
+    "id": "varberg",
+    "name": "Varberg"
+  },
+  {
+    "id": "vetlanda",
+    "name": "Vetlanda"
+  },
+  {
+    "id": "vimmerby",
+    "name": "Vimmerby"
+  },
+  {
+    "id": "visby",
+    "name": "Visby"
+  },
+  {
+    "id": "vanersborg",
+    "name": "Vänersborg"
+  },
+  {
+    "id": "varnamo",
+    "name": "Värnamo"
+  },
+  {
+    "id": "vastervik",
+    "name": "Västervik"
+  },
+  {
+    "id": "vasteras",
+    "name": "Västerås"
+  },
+  {
+    "id": "vaxjo",
+    "name": "Växjö"
+  },
+  {
+    "id": "ystad",
+    "name": "Ystad"
+  },
+  {
+    "id": "amal",
+    "name": "Åmål"
+  },
+  {
+    "id": "angelholm",
+    "name": "Ängelholm"
+  },
+  {
+    "id": "orebro",
+    "name": "Örebro"
+  },
+  {
+    "id": "ornskoldsvik",
+    "name": "Örnsköldsvik"
+  },
+  {
+    "id": "ostersund",
+    "name": "Östersund"
+  }
+]

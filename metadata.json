@@ -1,0 +1,6 @@
+{
+  "name": "IFiS Prayer Times API",
+  "description": "High-performance static & REST API server for Swedish IFiS prayer timetables across 111 cities in JSON, packed uint16 binary, and fixed-width CSV formats for Android and embedded IoT devices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
